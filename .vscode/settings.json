@@ -1,0 +1,21 @@
+{
+  "cSpell.words": [
+    "frontmatter",
+    "lastmod",
+    "mdclint",
+    "nitropack",
+    "nuxt",
+    "nuxthub",
+    "nuxtify",
+    "nuxtjs",
+    "unhead",
+    "vuetify"
+  ],
+  "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "never"
+  },
+  "editor.unicodeHighlight.allowedCharacters": {
+    "–": true
+  },
+}
