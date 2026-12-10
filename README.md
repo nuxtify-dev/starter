@@ -1,6 +1,6 @@
 # Nuxtify Starter
 
-Official starter template for [`@nuxtify/cms`](https://github.com/nuxtify-dev/cms)—a maintainable [Nuxt 4](https://nuxt.com/) and [Vuetify 3](https://vuetifyjs.com/) website foundation built for humans and AI coding agents.
+The official starter template and preferred starting point for [`@nuxtify/cms`](https://github.com/nuxtify-dev/cms)—a maintainable [Nuxt](https://nuxt.com/) and [Vuetify](https://vuetifyjs.com/) website foundation built for humans and AI coding agents. Pre-configured and ready to deploy to **Cloudflare Workers**, while remaining a standard Nuxt project you can deploy anywhere.
 
 [![Made with Nuxtify CMS](https://img.shields.io/badge/Made%20with-Nuxtify%20CMS-00DC82?labelColor=020420)](https://nuxtify.dev)
 [![📖 Docs](https://img.shields.io/badge/%F0%9F%93%96_Docs-nuxtify.dev-00DC82?labelColor=020420)](https://nuxtify.dev/docs)
@@ -83,7 +83,7 @@ Read the full [Build with AI Guide](https://nuxtify.dev/docs/getting-started/bui
 - `NAME` — Cloudflare Worker name (`nitro.cloudflare.wrangler.name`)
 - `DATABASE_ID` — Cloudflare D1 database ID (`hub.db.connection.databaseId`)
 
-Because this is a standard Nuxt 4 project, you can deploy to any Node.js, static, or edge provider by updating the `nitro` and `hub` blocks in `nuxt.config.ts`. See the [Deployment Guide](https://nuxtify.dev/docs/guides/production/deployment) for details.
+Because this is a standard Nuxt project, you can deploy to any Node.js, static, or edge provider by updating the `nitro` and `hub` blocks in `nuxt.config.ts`. See the [Deployment Guide](https://nuxtify.dev/docs/guides/production/deployment) for details.
 
 ## 📚 Learn More
 

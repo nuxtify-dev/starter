@@ -6,7 +6,7 @@ Canonical framework docs: `https://nuxtify.dev/llms.txt`
 
 ## Core Architecture & Required Files
 
-- `nuxt.config.ts` — Registers `'@nuxt/content'` and `'@nuxtify/cms'` in `modules`, sets `site` (`url`, `name`, `description`), and holds **build-time** `nuxtifyCms` options (`content.<collection>.enabled`, `content.<collection>.routePrefix`).
+- `nuxt.config.ts` — Registers `'@nuxt/content'` and `'@nuxtify/cms'` in `modules`, sets `site` (`url`, `name`, `description`), and holds **build-time** `nuxtifyCms` options (`content.<collection>.enabled`, `content.<collection>.routePrefix`). Pre-configured for Cloudflare Workers + NuxtHub D1 (`NAME`, `DATABASE_ID`) and adjustable for any Nuxt-supported host.
 - `content.config.ts` — Defines Nuxt Content v3 collections (`pages`, `articles`, `topics`, `contributors`, `docs`, `notes`) importing Zod schemas from `@nuxtify/cms/content`. Any custom collection must merge `createSeoSchema('<collectionName>')`.
 - `app/app.config.ts` — Holds **runtime** branding, logos, navigation menus (`primary`, `secondary`, `altPrimary`, `altSecondary`), announcement bar, credits, and contact emails under the `nuxtify` key.
 - `vuetify.config.ts` — Centralizes Vuetify theme colors, global component `defaults`, and MDC-used `components` (e.g., `['VBtn', 'VAlert']`) via `defineVuetifyConfiguration`.
@@ -38,5 +38,5 @@ Canonical framework docs: `https://nuxtify.dev/llms.txt`
 
 Before finishing changes, run:
 
-- `npx nuxt typecheck` — Confirm there are no TypeScript or content schema errors.
+- `npm run check` — Auto-fixes ESLint/Markdown style issues and runs `nuxt typecheck`.
 - `npm run dev` — Start the dev server and verify changed routes render without Vue/Vuetify console errors.
